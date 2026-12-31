@@ -1,0 +1,7 @@
+/target
+.env
+# db/
+.vscode
+.ds_store
+run.sh
+todo.md
